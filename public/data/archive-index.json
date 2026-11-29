@@ -1,6 +1,100 @@
 {
-  "generatedAt": "2026-11-28T07:50:09.797Z",
+  "generatedAt": "2026-11-29T07:28:35.664Z",
   "editions": [
+    {
+      "editionDate": "2026-11-29",
+      "edition": "2026.333",
+      "generatedAt": "2026-11-29T07:28:35.664Z",
+      "itemCount": 6,
+      "items": [
+        {
+          "id": "hn-50682659",
+          "title": "PocketBase has moved off GitHub",
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "source": "Hacker News",
+          "topic": "Community signal",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "289 points and 122 comments on Hacker News.",
+          "publishedAt": "2026-11-28T22:12:15.000Z",
+          "readingMinutes": 5,
+          "signal": 289,
+          "comments": 122,
+          "whyRead": "289 points and 122 comments make this an active technical discussion."
+        },
+        {
+          "id": "2d6fad23896f61",
+          "title": "BugStage - Git web server and discussions board for single-maintainers",
+          "url": "https://bugstage.dev/",
+          "source": "Lobsters",
+          "topic": "Programming",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Comments",
+          "publishedAt": "Sat, 28 Nov 2026 21:00:00 -0600",
+          "readingMinutes": 5,
+          "whyRead": "A fresh programming perspective from Lobsters."
+        },
+        {
+          "id": "ab27bc567fd047",
+          "title": "Sandboxes, secure inference, and keeping agents from going rogue",
+          "url": "https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/",
+          "source": "Stack Overflow Blog",
+          "topic": "Software",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "At We Are Developers, Ryan talks with Daytona CEO and cofounder Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard Risk about encrypted inference.",
+          "publishedAt": "Fri, 27 Nov 2026 08:40:00 GMT",
+          "readingMinutes": 5,
+          "whyRead": "At We Are Developers, Ryan talks with Daytona CEO and cofounder Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard Risk about encrypted inf"
+        },
+        {
+          "id": "9d0404c9fb375f",
+          "title": "Do AI coding agents struggle with non-REST APIs?",
+          "url": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
+          "source": "Microsoft Dev Blogs",
+          "topic": "Developer tools",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs with six models across 1,356 runs, and what decided whether agents succeeded had nothing to do with API style. The post Do AI coding agen",
+          "publishedAt": "Mon, 23 Nov 2026 10:25:28 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Should your next API be REST, or something else? "
+        },
+        {
+          "id": "e39ea887ec6e41",
+          "title": "Fragments: November 20",
+          "url": "https://martinfowler.com/fragments/2026-11-20.html",
+          "source": "Martin Fowler",
+          "topic": "Architecture",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review . Between a typical unhealthy pull request (CodeHealth 2.8) and a typical healthy one (9.7), that adds up to 22 to 35%. The measures of health come from CodeScene. The experiment lo",
+          "publishedAt": "2026-11-20T13:38:00-05:00",
+          "readingMinutes": 5,
+          "whyRead": "Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review . "
+        },
+        {
+          "id": "fallback-eng-1",
+          "title": "How to write a good software design document",
+          "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+          "source": "Industrial Empathy",
+          "topic": "Architecture",
+          "track": "engineering",
+          "section": "evergreen",
+          "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
+          "publishedAt": null,
+          "readingMinutes": 8,
+          "kind": "evergreen",
+          "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
+        }
+      ]
+    },
     {
       "editionDate": "2026-11-28",
       "edition": "2026.332",

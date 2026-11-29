@@ -1,38 +1,38 @@
 {
-  "editionDate": "2026-11-28",
-  "edition": "2026.332",
-  "generatedAt": "2026-11-28T07:50:09.797Z",
+  "editionDate": "2026-11-29",
+  "edition": "2026.333",
+  "generatedAt": "2026-11-29T07:28:35.664Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "hn-50674218",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev/",
+      "id": "hn-50682659",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
       "source": "Hacker News",
       "topic": "Community signal",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "188 points and 28 comments on Hacker News.",
-      "publishedAt": "2026-11-28T03:19:20.000Z",
+      "summary": "289 points and 122 comments on Hacker News.",
+      "publishedAt": "2026-11-28T22:12:15.000Z",
       "readingMinutes": 5,
-      "signal": 188,
-      "comments": 28,
-      "whyRead": "188 points and 28 comments make this an active technical discussion."
+      "signal": 289,
+      "comments": 122,
+      "whyRead": "289 points and 122 comments make this an active technical discussion."
     },
     {
-      "id": "54f574eda3562e",
-      "title": "FastLanes: Next-gen File Format",
-      "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
+      "id": "2d6fad23896f61",
+      "title": "BugStage - Git web server and discussions board for single-maintainers",
+      "url": "https://bugstage.dev/",
       "source": "Lobsters",
       "topic": "Programming",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "performance because this format optimizes SIMD support etc. Comments",
-      "publishedAt": "Fri, 27 Nov 2026 18:12:53 -0600",
+      "summary": "Comments",
+      "publishedAt": "Sat, 28 Nov 2026 21:00:00 -0600",
       "readingMinutes": 5,
-      "whyRead": "performance because this format optimizes SIMD support etc. "
+      "whyRead": "A fresh programming perspective from Lobsters."
     },
     {
       "id": "ab27bc567fd047",
@@ -49,18 +49,18 @@
       "whyRead": "At We Are Developers, Ryan talks with Daytona CEO and cofounder Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard Risk about encrypted inf"
     },
     {
-      "id": "ba5a00ac8ecd11",
-      "title": "Do inconsistent docs hurt AI coding agents?",
-      "url": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+      "id": "9d0404c9fb375f",
+      "title": "Do AI coding agents struggle with non-REST APIs?",
+      "url": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
       "source": "Microsoft Dev Blogs",
       "topic": "Developer tools",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for Developers .",
-      "publishedAt": "Wed, 25 Nov 2026 11:46:06 +0000",
+      "summary": "Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs with six models across 1,356 runs, and what decided whether agents succeeded had nothing to do with API style. The post Do AI coding agen",
+      "publishedAt": "Mon, 23 Nov 2026 10:25:28 +0000",
       "readingMinutes": 5,
-      "whyRead": "Somewhere in your docs, two pages disagree. "
+      "whyRead": "Should your next API be REST, or something else? "
     },
     {
       "id": "e39ea887ec6e41",
@@ -77,18 +77,18 @@
       "whyRead": "Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review . "
     },
     {
-      "id": "fallback-eng-3",
-      "title": "Latency numbers every programmer should know",
-      "url": "https://gist.github.com/jboner/2841832",
-      "source": "Jeff Dean notes",
-      "topic": "Performance",
+      "id": "fallback-eng-1",
+      "title": "How to write a good software design document",
+      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+      "source": "Industrial Empathy",
+      "topic": "Architecture",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
+      "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
       "publishedAt": null,
-      "readingMinutes": 4,
+      "readingMinutes": 8,
       "kind": "evergreen",
-      "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
+      "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
     }
   ]
 }
