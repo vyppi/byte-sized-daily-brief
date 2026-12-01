@@ -1,6 +1,102 @@
 {
-  "generatedAt": "2026-11-30T08:24:21.865Z",
+  "generatedAt": "2026-12-01T16:06:01.749Z",
   "editions": [
+    {
+      "editionDate": "2026-12-01",
+      "edition": "2026.335",
+      "generatedAt": "2026-12-01T16:06:01.749Z",
+      "itemCount": 6,
+      "items": [
+        {
+          "id": "56b7392acd6715",
+          "title": "How can you trust your code when you didn’t write it?",
+          "url": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/",
+          "source": "Stack Overflow Blog",
+          "topic": "Software",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Recorded at WeAreDevelopers, Ryan chats with Momentic’s Jeff An, Qodo’s Itamar Friedman, and Zerops’ Francesco Ciulla about building custom software factories to verify code you didn’t write, why fighting AI-generated bugs and code decay actually requires more AI, and whether mod",
+          "publishedAt": "Tue, 01 Dec 2026 08:40:00 GMT",
+          "readingMinutes": 5,
+          "whyRead": "Recorded at WeAreDevelopers, Ryan chats with Momentic’s Jeff An, Qodo’s Itamar Friedman, and Zerops’ Francesco Ciulla about building custom software factories to ver"
+        },
+        {
+          "id": "e7fee2a2eb1be8",
+          "title": "Advent of CVE - 24 daily security puzzles on a 100% static site",
+          "url": "https://adventofcve.com/",
+          "source": "Lobsters",
+          "topic": "Programming",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "I built Advent of CVE for openSUSE Hack Week 26 as a lightweight, Advent-of-Code-style daily security calendar running Dec 1 to Dec 24. Each day unlocks a 3-5 minute, 2-part puzzle (200 pts / 2 stars) based on real, publicly patched CVEs across four tracks: Linux, Cloud-Native (r",
+          "publishedAt": "Tue, 01 Dec 2026 03:14:30 -0600",
+          "readingMinutes": 5,
+          "whyRead": "I built Advent of CVE for openSUSE Hack Week 26 as a lightweight, Advent-of-Code-style daily security calendar running Dec 1 to Dec 24. "
+        },
+        {
+          "id": "hn-50714945",
+          "title": "Advent of Code 2026",
+          "url": "https://adventofcode.com/2026",
+          "source": "Hacker News",
+          "topic": "Community signal",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "388 points and 178 comments on Hacker News.",
+          "publishedAt": "2026-12-01T13:47:57.000Z",
+          "readingMinutes": 5,
+          "signal": 388,
+          "comments": 178,
+          "whyRead": "388 points and 178 comments make this an active technical discussion."
+        },
+        {
+          "id": "9d0404c9fb375f",
+          "title": "Do AI coding agents struggle with non-REST APIs?",
+          "url": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
+          "source": "Microsoft Dev Blogs",
+          "topic": "Developer tools",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs with six models across 1,356 runs, and what decided whether agents succeeded had nothing to do with API style. The post Do AI coding agen",
+          "publishedAt": "Mon, 23 Nov 2026 10:25:28 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Should your next API be REST, or something else? "
+        },
+        {
+          "id": "hn-50713581",
+          "title": "Show HN: A GUI for polishing the text your coding agent writes",
+          "url": "https://draftmux.raine.dev/",
+          "source": "Hacker News",
+          "topic": "Community signal",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "128 points and 47 comments on Hacker News.",
+          "publishedAt": "2026-12-01T11:29:50.000Z",
+          "readingMinutes": 5,
+          "signal": 128,
+          "comments": 47,
+          "whyRead": "128 points and 47 comments make this an active technical discussion."
+        },
+        {
+          "id": "fallback-eng-3",
+          "title": "Latency numbers every programmer should know",
+          "url": "https://gist.github.com/jboner/2841832",
+          "source": "Jeff Dean notes",
+          "topic": "Performance",
+          "track": "engineering",
+          "section": "evergreen",
+          "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
+          "publishedAt": null,
+          "readingMinutes": 4,
+          "kind": "evergreen",
+          "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
+        }
+      ]
+    },
     {
       "editionDate": "2026-11-30",
       "edition": "2026.334",
