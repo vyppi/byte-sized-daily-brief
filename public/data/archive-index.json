@@ -1,6 +1,100 @@
 {
-  "generatedAt": "2026-12-01T16:06:01.749Z",
+  "generatedAt": "2026-12-02T21:37:46.366Z",
   "editions": [
+    {
+      "editionDate": "2026-12-02",
+      "edition": "2026.336",
+      "generatedAt": "2026-12-02T21:37:46.366Z",
+      "itemCount": 6,
+      "items": [
+        {
+          "id": "51f122a66f75df",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "source": "GitHub Engineering",
+          "topic": "Engineering",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+          "publishedAt": "Wed, 02 Dec 2026 18:30:34 +0000",
+          "readingMinutes": 5,
+          "whyRead": "AI writes more code, faster, but security still needs your judgment. "
+        },
+        {
+          "id": "hn-50726701",
+          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "url": "https://deepmind.google/models/gemma/cellgemma/",
+          "source": "Hacker News",
+          "topic": "Community signal",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "549 points and 108 comments on Hacker News.",
+          "publishedAt": "2026-12-02T08:41:23.000Z",
+          "readingMinutes": 5,
+          "signal": 549,
+          "comments": 108,
+          "whyRead": "549 points and 108 comments make this an active technical discussion."
+        },
+        {
+          "id": "178dd94dedb789",
+          "title": "Closing the knowledge loop",
+          "url": "https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/",
+          "source": "Stack Overflow Blog",
+          "topic": "Software",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.",
+          "publishedAt": "Wed, 02 Dec 2026 18:19:00 GMT",
+          "readingMinutes": 5,
+          "whyRead": "Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. "
+        },
+        {
+          "id": "5a5cd1d20b839a",
+          "title": "Peer (to peer) Programming",
+          "url": "https://meejah.ca/blog/peer-programming",
+          "source": "Lobsters",
+          "topic": "Programming",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Comments",
+          "publishedAt": "Wed, 02 Dec 2026 14:38:55 -0600",
+          "readingMinutes": 5,
+          "whyRead": "A fresh programming perspective from Lobsters."
+        },
+        {
+          "id": "9d0404c9fb375f",
+          "title": "Do AI coding agents struggle with non-REST APIs?",
+          "url": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
+          "source": "Microsoft Dev Blogs",
+          "topic": "Developer tools",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs with six models across 1,356 runs, and what decided whether agents succeeded had nothing to do with API style. The post Do AI coding agen",
+          "publishedAt": "Mon, 23 Nov 2026 10:25:28 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Should your next API be REST, or something else? "
+        },
+        {
+          "id": "fallback-eng-1",
+          "title": "How to write a good software design document",
+          "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+          "source": "Industrial Empathy",
+          "topic": "Architecture",
+          "track": "engineering",
+          "section": "evergreen",
+          "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
+          "publishedAt": null,
+          "readingMinutes": 8,
+          "kind": "evergreen",
+          "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
+        }
+      ]
+    },
     {
       "editionDate": "2026-12-01",
       "edition": "2026.335",
