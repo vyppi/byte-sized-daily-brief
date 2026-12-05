@@ -1,36 +1,50 @@
 {
-  "editionDate": "2026-12-04",
-  "edition": "2026.338",
-  "generatedAt": "2026-12-04T01:05:26.659Z",
+  "editionDate": "2026-12-05",
+  "edition": "2026.339",
+  "generatedAt": "2026-12-05T07:47:19.244Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "hn-50752861",
-      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
-      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "id": "hn-50765700",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "source": "Hacker News",
       "topic": "Community signal",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "198 points and 125 comments on Hacker News.",
-      "publishedAt": "2026-12-03T21:41:18.000Z",
+      "summary": "165 points and 82 comments on Hacker News.",
+      "publishedAt": "2026-12-04T19:32:35.000Z",
       "readingMinutes": 5,
-      "signal": 198,
-      "comments": 125,
-      "whyRead": "198 points and 125 comments make this an active technical discussion."
+      "signal": 165,
+      "comments": 82,
+      "whyRead": "165 points and 82 comments make this an active technical discussion."
     },
     {
-      "id": "7d6414469fe013",
-      "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
-      "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+      "id": "9b860099941ee6",
+      "title": "Escaping the \"large language molasses\" of the agentic web",
+      "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
+      "source": "Stack Overflow Blog",
+      "topic": "Software",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than just GPUs; and why we need to design agentic experiences tha",
+      "publishedAt": "Fri, 04 Dec 2026 08:40:00 GMT",
+      "readingMinutes": 5,
+      "whyRead": "Ryan chats with Dr. "
+    },
+    {
+      "id": "eab5abd252d955",
+      "title": "Snapshot tests in Gleam: smarter testing, less work",
+      "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
       "source": "Lobsters",
       "topic": "Programming",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
       "summary": "Comments",
-      "publishedAt": "Thu, 03 Dec 2026 13:21:28 -0600",
+      "publishedAt": "Sat, 05 Dec 2026 01:20:33 -0600",
       "readingMinutes": 5,
       "whyRead": "A fresh programming perspective from Lobsters."
     },
@@ -49,20 +63,6 @@
       "whyRead": "AI writes more code, faster, but security still needs your judgment. "
     },
     {
-      "id": "178dd94dedb789",
-      "title": "Closing the knowledge loop",
-      "url": "https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/",
-      "source": "Stack Overflow Blog",
-      "topic": "Software",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.",
-      "publishedAt": "Wed, 02 Dec 2026 18:19:00 GMT",
-      "readingMinutes": 5,
-      "whyRead": "Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. "
-    },
-    {
       "id": "ba5a00ac8ecd11",
       "title": "Do inconsistent docs hurt AI coding agents?",
       "url": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
@@ -77,18 +77,18 @@
       "whyRead": "Somewhere in your docs, two pages disagree. "
     },
     {
-      "id": "fallback-eng-3",
-      "title": "Latency numbers every programmer should know",
-      "url": "https://gist.github.com/jboner/2841832",
-      "source": "Jeff Dean notes",
-      "topic": "Performance",
+      "id": "fallback-eng-1",
+      "title": "How to write a good software design document",
+      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+      "source": "Industrial Empathy",
+      "topic": "Architecture",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
+      "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
       "publishedAt": null,
-      "readingMinutes": 4,
+      "readingMinutes": 8,
       "kind": "evergreen",
-      "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
+      "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
     }
   ]
 }
