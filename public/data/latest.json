@@ -1,24 +1,52 @@
 {
-  "editionDate": "2026-12-05",
-  "edition": "2026.339",
-  "generatedAt": "2026-12-05T07:47:19.244Z",
+  "editionDate": "2026-12-06",
+  "edition": "2026.340",
+  "generatedAt": "2026-12-06T07:34:47.401Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "hn-50765700",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "id": "hn-50779630",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
       "source": "Hacker News",
       "topic": "Community signal",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "165 points and 82 comments on Hacker News.",
-      "publishedAt": "2026-12-04T19:32:35.000Z",
+      "summary": "111 points and 31 comments on Hacker News.",
+      "publishedAt": "2026-12-06T00:37:45.000Z",
       "readingMinutes": 5,
-      "signal": 165,
-      "comments": 82,
-      "whyRead": "165 points and 82 comments make this an active technical discussion."
+      "signal": 111,
+      "comments": 31,
+      "whyRead": "111 points and 31 comments make this an active technical discussion."
+    },
+    {
+      "id": "91ec5dc5ee4258",
+      "title": "Embedded Rust from Scratch",
+      "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+      "source": "Lobsters",
+      "topic": "Programming",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "Comments",
+      "publishedAt": "Sun, 06 Dec 2026 00:52:30 -0600",
+      "readingMinutes": 5,
+      "whyRead": "A fresh programming perspective from Lobsters."
+    },
+    {
+      "id": "f3b25e697950fc",
+      "title": "Fragments: December 5",
+      "url": "https://martinfowler.com/fragments/2026-12-05.html",
+      "source": "Martin Fowler",
+      "topic": "Architecture",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were ex",
+      "publishedAt": "2026-12-05T20:10:00+05:30",
+      "readingMinutes": 5,
+      "whyRead": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. "
     },
     {
       "id": "9b860099941ee6",
@@ -35,20 +63,6 @@
       "whyRead": "Ryan chats with Dr. "
     },
     {
-      "id": "eab5abd252d955",
-      "title": "Snapshot tests in Gleam: smarter testing, less work",
-      "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
-      "source": "Lobsters",
-      "topic": "Programming",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "Comments",
-      "publishedAt": "Sat, 05 Dec 2026 01:20:33 -0600",
-      "readingMinutes": 5,
-      "whyRead": "A fresh programming perspective from Lobsters."
-    },
-    {
       "id": "51f122a66f75df",
       "title": "How do you build securely when AI is writing more of the code?",
       "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
@@ -63,32 +77,18 @@
       "whyRead": "AI writes more code, faster, but security still needs your judgment. "
     },
     {
-      "id": "ba5a00ac8ecd11",
-      "title": "Do inconsistent docs hurt AI coding agents?",
-      "url": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
-      "source": "Microsoft Dev Blogs",
-      "topic": "Developer tools",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for Developers .",
-      "publishedAt": "Wed, 25 Nov 2026 11:46:06 +0000",
-      "readingMinutes": 5,
-      "whyRead": "Somewhere in your docs, two pages disagree. "
-    },
-    {
-      "id": "fallback-eng-1",
-      "title": "How to write a good software design document",
-      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
-      "source": "Industrial Empathy",
-      "topic": "Architecture",
+      "id": "fallback-eng-2",
+      "title": "The twelve-factor app methodology remains useful",
+      "url": "https://12factor.net/",
+      "source": "12 Factor",
+      "topic": "Systems",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
+      "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
       "publishedAt": null,
-      "readingMinutes": 8,
+      "readingMinutes": 7,
       "kind": "evergreen",
-      "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
+      "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
     }
   ]
 }
