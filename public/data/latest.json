@@ -1,36 +1,36 @@
 {
-  "editionDate": "2026-12-06",
-  "edition": "2026.340",
-  "generatedAt": "2026-12-06T07:34:47.401Z",
+  "editionDate": "2026-12-07",
+  "edition": "2026.341",
+  "generatedAt": "2026-12-07T08:13:50.564Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "hn-50779630",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
+      "id": "hn-50788025",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
       "source": "Hacker News",
       "topic": "Community signal",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "111 points and 31 comments on Hacker News.",
-      "publishedAt": "2026-12-06T00:37:45.000Z",
+      "summary": "166 points and 47 comments on Hacker News.",
+      "publishedAt": "2026-12-06T21:33:36.000Z",
       "readingMinutes": 5,
-      "signal": 111,
-      "comments": 31,
-      "whyRead": "111 points and 31 comments make this an active technical discussion."
+      "signal": 166,
+      "comments": 47,
+      "whyRead": "166 points and 47 comments make this an active technical discussion."
     },
     {
-      "id": "91ec5dc5ee4258",
-      "title": "Embedded Rust from Scratch",
-      "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+      "id": "a5ccd7b89070f4",
+      "title": "Avent of TinyGo: //go:inline",
+      "url": "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
       "source": "Lobsters",
       "topic": "Programming",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
       "summary": "Comments",
-      "publishedAt": "Sun, 06 Dec 2026 00:52:30 -0600",
+      "publishedAt": "Sun, 06 Dec 2026 20:04:23 -0600",
       "readingMinutes": 5,
       "whyRead": "A fresh programming perspective from Lobsters."
     },
@@ -77,18 +77,18 @@
       "whyRead": "AI writes more code, faster, but security still needs your judgment. "
     },
     {
-      "id": "fallback-eng-2",
-      "title": "The twelve-factor app methodology remains useful",
-      "url": "https://12factor.net/",
-      "source": "12 Factor",
-      "topic": "Systems",
+      "id": "fallback-eng-3",
+      "title": "Latency numbers every programmer should know",
+      "url": "https://gist.github.com/jboner/2841832",
+      "source": "Jeff Dean notes",
+      "topic": "Performance",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
+      "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
       "publishedAt": null,
-      "readingMinutes": 7,
+      "readingMinutes": 4,
       "kind": "evergreen",
-      "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
+      "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
     }
   ]
 }
