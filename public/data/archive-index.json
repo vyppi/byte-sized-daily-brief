@@ -1,6 +1,100 @@
 {
-  "generatedAt": "2026-12-07T08:13:50.564Z",
+  "generatedAt": "2026-12-08T10:56:13.004Z",
   "editions": [
+    {
+      "editionDate": "2026-12-08",
+      "edition": "2026.342",
+      "generatedAt": "2026-12-08T10:56:13.004Z",
+      "itemCount": 6,
+      "items": [
+        {
+          "id": "917937bd243d46",
+          "title": "The real economics of AI inference",
+          "url": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/",
+          "source": "Stack Overflow Blog",
+          "topic": "Software",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Ryan chats with Dan Fu, Senior Vice President of Research at Together AI, about why running AI day-to-day costs so much more than building it in the first place, how servers divide up the work of reading prompts and writing answers, and how smart shortcuts—like shrinking data, gu",
+          "publishedAt": "Tue, 08 Dec 2026 08:40:00 GMT",
+          "readingMinutes": 5,
+          "whyRead": "Ryan chats with Dan Fu, Senior Vice President of Research at Together AI, about why running AI day-to-day costs so much more than building it in the first place, how"
+        },
+        {
+          "id": "hn-50803168",
+          "title": "Finding a zero-day RCE in Zoom's custom video codec",
+          "url": "https://mrbruh.com/zoom/",
+          "source": "Hacker News",
+          "topic": "Community signal",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "213 points and 36 comments on Hacker News.",
+          "publishedAt": "2026-12-08T01:32:55.000Z",
+          "readingMinutes": 5,
+          "signal": 213,
+          "comments": 36,
+          "whyRead": "213 points and 36 comments make this an active technical discussion."
+        },
+        {
+          "id": "fe81c67898dc8e",
+          "title": "Playing Whack-a-Mole with Syslinux",
+          "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
+          "source": "Lobsters",
+          "topic": "Programming",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Comments",
+          "publishedAt": "Tue, 08 Dec 2026 02:17:16 -0600",
+          "readingMinutes": 5,
+          "whyRead": "A fresh programming perspective from Lobsters."
+        },
+        {
+          "id": "68fe86525a8dd4",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "source": "GitHub Engineering",
+          "topic": "Engineering",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appear",
+          "publishedAt": "Mon, 07 Dec 2026 16:54:29 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. "
+        },
+        {
+          "id": "f3b25e697950fc",
+          "title": "Fragments: December 5",
+          "url": "https://martinfowler.com/fragments/2026-12-05.html",
+          "source": "Martin Fowler",
+          "topic": "Architecture",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were ex",
+          "publishedAt": "2026-12-05T20:10:00+05:30",
+          "readingMinutes": 5,
+          "whyRead": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. "
+        },
+        {
+          "id": "fallback-eng-1",
+          "title": "How to write a good software design document",
+          "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+          "source": "Industrial Empathy",
+          "topic": "Architecture",
+          "track": "engineering",
+          "section": "evergreen",
+          "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
+          "publishedAt": null,
+          "readingMinutes": 8,
+          "kind": "evergreen",
+          "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
+        }
+      ]
+    },
     {
       "editionDate": "2026-12-07",
       "edition": "2026.341",
