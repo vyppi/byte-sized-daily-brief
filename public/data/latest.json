@@ -1,9 +1,53 @@
 {
-  "editionDate": "2026-12-08",
-  "edition": "2026.342",
-  "generatedAt": "2026-12-08T10:56:13.004Z",
+  "editionDate": "2026-12-09",
+  "edition": "2026.343",
+  "generatedAt": "2026-12-09T11:23:54.455Z",
   "sourceCount": 6,
   "items": [
+    {
+      "id": "hn-50818064",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "source": "Hacker News",
+      "topic": "Community signal",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "383 points and 116 comments on Hacker News.",
+      "publishedAt": "2026-12-09T03:30:24.000Z",
+      "readingMinutes": 5,
+      "signal": 383,
+      "comments": 116,
+      "whyRead": "383 points and 116 comments make this an active technical discussion."
+    },
+    {
+      "id": "bcf4b02b43d83e",
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "GitHub Engineering",
+      "topic": "Engineering",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "publishedAt": "Tue, 08 Dec 2026 20:06:26 +0000",
+      "readingMinutes": 5,
+      "whyRead": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. "
+    },
+    {
+      "id": "a2291c310965de",
+      "title": "What is your personal infosec setup?",
+      "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+      "source": "Lobsters",
+      "topic": "Programming",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "With all the recent breaches and lots more to come, what are you all doing for your personal security?",
+      "publishedAt": "Wed, 09 Dec 2026 04:38:00 -0600",
+      "readingMinutes": 5,
+      "whyRead": "With all the recent breaches and lots more to come, what are you all doing for your personal security?"
+    },
     {
       "id": "917937bd243d46",
       "title": "The real economics of AI inference",
@@ -17,50 +61,6 @@
       "publishedAt": "Tue, 08 Dec 2026 08:40:00 GMT",
       "readingMinutes": 5,
       "whyRead": "Ryan chats with Dan Fu, Senior Vice President of Research at Together AI, about why running AI day-to-day costs so much more than building it in the first place, how"
-    },
-    {
-      "id": "hn-50803168",
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "url": "https://mrbruh.com/zoom/",
-      "source": "Hacker News",
-      "topic": "Community signal",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "213 points and 36 comments on Hacker News.",
-      "publishedAt": "2026-12-08T01:32:55.000Z",
-      "readingMinutes": 5,
-      "signal": 213,
-      "comments": 36,
-      "whyRead": "213 points and 36 comments make this an active technical discussion."
-    },
-    {
-      "id": "fe81c67898dc8e",
-      "title": "Playing Whack-a-Mole with Syslinux",
-      "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
-      "source": "Lobsters",
-      "topic": "Programming",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "Comments",
-      "publishedAt": "Tue, 08 Dec 2026 02:17:16 -0600",
-      "readingMinutes": 5,
-      "whyRead": "A fresh programming perspective from Lobsters."
-    },
-    {
-      "id": "68fe86525a8dd4",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "GitHub Engineering",
-      "topic": "Engineering",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appear",
-      "publishedAt": "Mon, 07 Dec 2026 16:54:29 +0000",
-      "readingMinutes": 5,
-      "whyRead": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. "
     },
     {
       "id": "f3b25e697950fc",
@@ -77,18 +77,18 @@
       "whyRead": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. "
     },
     {
-      "id": "fallback-eng-1",
-      "title": "How to write a good software design document",
-      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
-      "source": "Industrial Empathy",
-      "topic": "Architecture",
+      "id": "fallback-eng-2",
+      "title": "The twelve-factor app methodology remains useful",
+      "url": "https://12factor.net/",
+      "source": "12 Factor",
+      "topic": "Systems",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
+      "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
       "publishedAt": null,
-      "readingMinutes": 8,
+      "readingMinutes": 7,
       "kind": "evergreen",
-      "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
+      "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
     }
   ]
 }
