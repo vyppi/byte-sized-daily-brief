@@ -1,52 +1,52 @@
 {
-  "editionDate": "2026-12-09",
-  "edition": "2026.343",
-  "generatedAt": "2026-12-09T11:23:54.455Z",
+  "editionDate": "2026-12-10",
+  "edition": "2026.344",
+  "generatedAt": "2026-12-10T14:29:04.368Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "hn-50818064",
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
+      "id": "hn-50837118",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
       "source": "Hacker News",
       "topic": "Community signal",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "383 points and 116 comments on Hacker News.",
-      "publishedAt": "2026-12-09T03:30:24.000Z",
+      "summary": "1041 points and 197 comments on Hacker News.",
+      "publishedAt": "2026-12-10T12:11:35.000Z",
       "readingMinutes": 5,
-      "signal": 383,
-      "comments": 116,
-      "whyRead": "383 points and 116 comments make this an active technical discussion."
+      "signal": 1041,
+      "comments": 197,
+      "whyRead": "1041 points and 197 comments make this an active technical discussion."
     },
     {
-      "id": "bcf4b02b43d83e",
-      "title": "Secure your repository in two minutes with gh secure",
-      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "id": "ed4854411c2521",
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
       "source": "GitHub Engineering",
       "topic": "Engineering",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
-      "publishedAt": "Tue, 08 Dec 2026 20:06:26 +0000",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+      "publishedAt": "Wed, 09 Dec 2026 18:29:37 +0000",
       "readingMinutes": 5,
-      "whyRead": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. "
+      "whyRead": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. "
     },
     {
-      "id": "a2291c310965de",
-      "title": "What is your personal infosec setup?",
-      "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+      "id": "6888764edf671e",
+      "title": "libexpat and Sorona.xyz are not on the same team",
+      "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
       "source": "Lobsters",
       "topic": "Programming",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "With all the recent breaches and lots more to come, what are you all doing for your personal security?",
-      "publishedAt": "Wed, 09 Dec 2026 04:38:00 -0600",
+      "summary": "Comments",
+      "publishedAt": "Thu, 10 Dec 2026 07:45:45 -0600",
       "readingMinutes": 5,
-      "whyRead": "With all the recent breaches and lots more to come, what are you all doing for your personal security?"
+      "whyRead": "A fresh programming perspective from Lobsters."
     },
     {
       "id": "917937bd243d46",
@@ -77,18 +77,18 @@
       "whyRead": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. "
     },
     {
-      "id": "fallback-eng-2",
-      "title": "The twelve-factor app methodology remains useful",
-      "url": "https://12factor.net/",
-      "source": "12 Factor",
-      "topic": "Systems",
+      "id": "fallback-eng-3",
+      "title": "Latency numbers every programmer should know",
+      "url": "https://gist.github.com/jboner/2841832",
+      "source": "Jeff Dean notes",
+      "topic": "Performance",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
+      "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
       "publishedAt": null,
-      "readingMinutes": 7,
+      "readingMinutes": 4,
       "kind": "evergreen",
-      "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
+      "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
     }
   ]
 }
