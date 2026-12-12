@@ -1,24 +1,22 @@
 {
-  "editionDate": "2026-12-11",
-  "edition": "2026.345",
-  "generatedAt": "2026-12-11T15:07:47.972Z",
+  "editionDate": "2026-12-12",
+  "edition": "2026.346",
+  "generatedAt": "2026-12-12T14:48:43.701Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "hn-50852005",
-      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "source": "Hacker News",
-      "topic": "Community signal",
+      "id": "505c0ecc358db5",
+      "title": "WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?",
+      "url": "https://joshua.hu/chatgpt-fail-loading-firefox",
+      "source": "Lobsters",
+      "topic": "Programming",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "925 points and 382 comments on Hacker News.",
-      "publishedAt": "2026-12-11T12:28:05.000Z",
+      "summary": "Comments",
+      "publishedAt": "Sat, 12 Dec 2026 05:35:03 -0600",
       "readingMinutes": 5,
-      "signal": 925,
-      "comments": 382,
-      "whyRead": "925 points and 382 comments make this an active technical discussion."
+      "whyRead": "A fresh programming perspective from Lobsters."
     },
     {
       "id": "e38ce25bb24f61",
@@ -35,6 +33,22 @@
       "whyRead": "Ryan chats with Mike Freedman, co-founder and CTO at Tiger Data, about why rising rack densities are pushing data centers from air to liquid cooling, how energy bott"
     },
     {
+      "id": "hn-50865651",
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "url": "https://github.com/Azzurriii/egron",
+      "source": "Hacker News",
+      "topic": "Community signal",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "5 points and 1 comments on Hacker News.",
+      "publishedAt": "2026-12-12T14:06:24.000Z",
+      "readingMinutes": 5,
+      "signal": 5,
+      "comments": 1,
+      "whyRead": "5 points and 1 comments make this an active technical discussion."
+    },
+    {
       "id": "1f64d7758bc276",
       "title": "Update on the May 2026 GitHub security incident",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
@@ -47,20 +61,6 @@
       "publishedAt": "Thu, 10 Dec 2026 22:01:44 +0000",
       "readingMinutes": 5,
       "whyRead": "We have completed our review of this incident. "
-    },
-    {
-      "id": "7aaaa19db4925f",
-      "title": "Loading the dice in SQLite",
-      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
-      "source": "Lobsters",
-      "topic": "Programming",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "Comments",
-      "publishedAt": "Fri, 11 Dec 2026 08:58:39 -0600",
-      "readingMinutes": 5,
-      "whyRead": "A fresh programming perspective from Lobsters."
     },
     {
       "id": "f3b25e697950fc",
@@ -77,18 +77,18 @@
       "whyRead": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. "
     },
     {
-      "id": "fallback-eng-1",
-      "title": "How to write a good software design document",
-      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
-      "source": "Industrial Empathy",
-      "topic": "Architecture",
+      "id": "fallback-eng-2",
+      "title": "The twelve-factor app methodology remains useful",
+      "url": "https://12factor.net/",
+      "source": "12 Factor",
+      "topic": "Systems",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
+      "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
       "publishedAt": null,
-      "readingMinutes": 8,
+      "readingMinutes": 7,
       "kind": "evergreen",
-      "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
+      "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
     }
   ]
 }
