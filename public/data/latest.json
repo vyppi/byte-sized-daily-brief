@@ -1,20 +1,36 @@
 {
-  "editionDate": "2026-12-12",
-  "edition": "2026.346",
-  "generatedAt": "2026-12-12T14:48:43.701Z",
+  "editionDate": "2026-12-13",
+  "edition": "2026.347",
+  "generatedAt": "2026-12-13T13:28:48.480Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "505c0ecc358db5",
-      "title": "WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?",
-      "url": "https://joshua.hu/chatgpt-fail-loading-firefox",
+      "id": "hn-50872936",
+      "title": "RScode: A VSCode Clone in Rust",
+      "url": "https://github.com/rokartur/rscode",
+      "source": "Hacker News",
+      "topic": "Community signal",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "109 points and 76 comments on Hacker News.",
+      "publishedAt": "2026-12-13T04:45:00.000Z",
+      "readingMinutes": 5,
+      "signal": 109,
+      "comments": 76,
+      "whyRead": "109 points and 76 comments make this an active technical discussion."
+    },
+    {
+      "id": "e891741c3f5a8f",
+      "title": "Software archaeology: a hard-coded check for Hyperterminal in WinExec",
+      "url": "http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/",
       "source": "Lobsters",
       "topic": "Programming",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
       "summary": "Comments",
-      "publishedAt": "Sat, 12 Dec 2026 05:35:03 -0600",
+      "publishedAt": "Sat, 12 Dec 2026 08:54:26 -0600",
       "readingMinutes": 5,
       "whyRead": "A fresh programming perspective from Lobsters."
     },
@@ -31,22 +47,6 @@
       "publishedAt": "Fri, 11 Dec 2026 08:40:00 GMT",
       "readingMinutes": 5,
       "whyRead": "Ryan chats with Mike Freedman, co-founder and CTO at Tiger Data, about why rising rack densities are pushing data centers from air to liquid cooling, how energy bott"
-    },
-    {
-      "id": "hn-50865651",
-      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-      "url": "https://github.com/Azzurriii/egron",
-      "source": "Hacker News",
-      "topic": "Community signal",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "5 points and 1 comments on Hacker News.",
-      "publishedAt": "2026-12-12T14:06:24.000Z",
-      "readingMinutes": 5,
-      "signal": 5,
-      "comments": 1,
-      "whyRead": "5 points and 1 comments make this an active technical discussion."
     },
     {
       "id": "1f64d7758bc276",
@@ -77,18 +77,18 @@
       "whyRead": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. "
     },
     {
-      "id": "fallback-eng-2",
-      "title": "The twelve-factor app methodology remains useful",
-      "url": "https://12factor.net/",
-      "source": "12 Factor",
-      "topic": "Systems",
+      "id": "fallback-eng-3",
+      "title": "Latency numbers every programmer should know",
+      "url": "https://gist.github.com/jboner/2841832",
+      "source": "Jeff Dean notes",
+      "topic": "Performance",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
+      "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
       "publishedAt": null,
-      "readingMinutes": 7,
+      "readingMinutes": 4,
       "kind": "evergreen",
-      "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
+      "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
     }
   ]
 }
