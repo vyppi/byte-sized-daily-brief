@@ -1,38 +1,52 @@
 {
-  "editionDate": "2026-12-16",
-  "edition": "2026.350",
-  "generatedAt": "2026-12-16T11:44:38.086Z",
+  "editionDate": "2026-12-17",
+  "edition": "2026.351",
+  "generatedAt": "2026-12-17T05:53:21.917Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "hn-50913660",
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "id": "hn-50928210",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
       "source": "Hacker News",
       "topic": "Community signal",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "145 points and 73 comments on Hacker News.",
-      "publishedAt": "2026-12-16T01:42:12.000Z",
+      "summary": "259 points and 89 comments on Hacker News.",
+      "publishedAt": "2026-12-17T00:04:32.000Z",
       "readingMinutes": 5,
-      "signal": 145,
-      "comments": 73,
-      "whyRead": "145 points and 73 comments make this an active technical discussion."
+      "signal": 259,
+      "comments": 89,
+      "whyRead": "259 points and 89 comments make this an active technical discussion."
     },
     {
-      "id": "739fab30e4895d",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "id": "e5e92c60d18d21",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
       "source": "GitHub Engineering",
       "topic": "Engineering",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "publishedAt": "Tue, 15 Dec 2026 16:00:00 +0000",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+      "publishedAt": "Wed, 16 Dec 2026 17:31:44 +0000",
       "readingMinutes": 5,
-      "whyRead": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. "
+      "whyRead": "This step-by-step guide will help you make and improve the skills you use every day. "
+    },
+    {
+      "id": "1842b783607357",
+      "title": "A native API for Linux configuration: varlink + systemd",
+      "url": "https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/",
+      "source": "Lobsters",
+      "topic": "Programming",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "Comments",
+      "publishedAt": "Wed, 16 Dec 2026 12:58:22 -0600",
+      "readingMinutes": 5,
+      "whyRead": "A fresh programming perspective from Lobsters."
     },
     {
       "id": "48871b1df54562",
@@ -49,20 +63,6 @@
       "whyRead": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. "
     },
     {
-      "id": "1b58ac307da049",
-      "title": "Rewriting Paperback in Rust, mostly by hand",
-      "url": "https://quin.fyi/posts/paperback-rust.html",
-      "source": "Lobsters",
-      "topic": "Programming",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "Comments",
-      "publishedAt": "Wed, 16 Dec 2026 05:11:30 -0600",
-      "readingMinutes": 5,
-      "whyRead": "A fresh programming perspective from Lobsters."
-    },
-    {
       "id": "ea634dbc9b1512",
       "title": "Data is a civil liberties issue",
       "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
@@ -77,18 +77,18 @@
       "whyRead": "Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, w"
     },
     {
-      "id": "fallback-eng-3",
-      "title": "Latency numbers every programmer should know",
-      "url": "https://gist.github.com/jboner/2841832",
-      "source": "Jeff Dean notes",
-      "topic": "Performance",
+      "id": "fallback-eng-1",
+      "title": "How to write a good software design document",
+      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+      "source": "Industrial Empathy",
+      "topic": "Architecture",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
+      "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
       "publishedAt": null,
-      "readingMinutes": 4,
+      "readingMinutes": 8,
       "kind": "evergreen",
-      "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
+      "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
     }
   ]
 }
