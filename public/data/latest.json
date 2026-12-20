@@ -1,9 +1,25 @@
 {
-  "editionDate": "2026-12-19",
-  "edition": "2026.353",
-  "generatedAt": "2026-12-19T05:14:11.678Z",
+  "editionDate": "2026-12-20",
+  "edition": "2026.354",
+  "generatedAt": "2026-12-20T05:01:38.987Z",
   "sourceCount": 6,
   "items": [
+    {
+      "id": "hn-50971112",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "topic": "Community signal",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "579 points and 274 comments on Hacker News.",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "readingMinutes": 5,
+      "signal": 579,
+      "comments": 274,
+      "whyRead": "579 points and 274 comments make this an active technical discussion."
+    },
     {
       "id": "d7292088284527",
       "title": "Prompts aren&#x27;t guardrails: securing AI agents at the API layer",
@@ -19,20 +35,18 @@
       "whyRead": "A fresh software perspective from Stack Overflow Blog."
     },
     {
-      "id": "hn-50960211",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "source": "Hacker News",
-      "topic": "Community signal",
+      "id": "134238b1357671",
+      "title": "Adobe Must Die",
+      "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+      "source": "Lobsters",
+      "topic": "Programming",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "117 points and 72 comments on Hacker News.",
-      "publishedAt": "2026-12-19T01:31:44.000Z",
+      "summary": "Comments",
+      "publishedAt": "Sat, 19 Dec 2026 22:13:26 -0600",
       "readingMinutes": 5,
-      "signal": 117,
-      "comments": 72,
-      "whyRead": "117 points and 72 comments make this an active technical discussion."
+      "whyRead": "A fresh programming perspective from Lobsters."
     },
     {
       "id": "ab3b6f047d568d",
@@ -49,20 +63,6 @@
       "whyRead": "Learn how to configure options in the advanced setup and add custom CodeQL queries. "
     },
     {
-      "id": "02d4c1ebea3919",
-      "title": "OpenWrt: Changes to the Security Support Policy",
-      "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
-      "source": "Lobsters",
-      "topic": "Programming",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "Comments",
-      "publishedAt": "Fri, 18 Dec 2026 20:05:49 -0600",
-      "readingMinutes": 5,
-      "whyRead": "A fresh programming perspective from Lobsters."
-    },
-    {
       "id": "d48a49551d3550",
       "title": "Owning the story and outsourcing visuals to AI",
       "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
@@ -77,18 +77,18 @@
       "whyRead": "AI can generate your slides and videos, but it does best after you've nailed your narrative. "
     },
     {
-      "id": "fallback-eng-3",
-      "title": "Latency numbers every programmer should know",
-      "url": "https://gist.github.com/jboner/2841832",
-      "source": "Jeff Dean notes",
-      "topic": "Performance",
+      "id": "fallback-eng-1",
+      "title": "How to write a good software design document",
+      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+      "source": "Industrial Empathy",
+      "topic": "Architecture",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
+      "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
       "publishedAt": null,
-      "readingMinutes": 4,
+      "readingMinutes": 8,
       "kind": "evergreen",
-      "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
+      "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
     }
   ]
 }
