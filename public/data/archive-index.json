@@ -1,6 +1,100 @@
 {
-  "generatedAt": "2026-12-21T05:41:59.228Z",
+  "generatedAt": "2026-12-22T06:44:19.351Z",
   "editions": [
+    {
+      "editionDate": "2026-12-22",
+      "edition": "2026.356",
+      "generatedAt": "2026-12-22T06:44:19.351Z",
+      "itemCount": 6,
+      "items": [
+        {
+          "id": "a34836d5d59bfd",
+          "title": "Can physics fix your LLM&#x27;s hallucinations?",
+          "url": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
+          "source": "Stack Overflow Blog",
+          "topic": "Software",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Ryan chats with Kristopher Fuhr, Chief Operating Officer at HeyDonto, and Dr. Reza Nehzati, founder/Chief Science Officer/CTO of HeyDonto, about applying Data Field Theory (DFT) to create a physics-based learning state for AI models.",
+          "publishedAt": "Tue, 22 Dec 2026 05:40:00 GMT",
+          "readingMinutes": 5,
+          "whyRead": "Ryan chats with Kristopher Fuhr, Chief Operating Officer at HeyDonto, and Dr. "
+        },
+        {
+          "id": "hn-50997263",
+          "title": "macOS Golden Gate 27.3.1 Released",
+          "url": "https://support.apple.com/en-us/150285",
+          "source": "Hacker News",
+          "topic": "Community signal",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "151 points and 86 comments on Hacker News.",
+          "publishedAt": "2026-12-21T20:56:46.000Z",
+          "readingMinutes": 5,
+          "signal": 151,
+          "comments": 86,
+          "whyRead": "151 points and 86 comments make this an active technical discussion."
+        },
+        {
+          "id": "9a053218d6faf6",
+          "title": "Fragments: December 21",
+          "url": "https://martinfowler.com/fragments/2026-12-21.html",
+          "source": "Martin Fowler",
+          "topic": "Architecture",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting an",
+          "publishedAt": "2026-12-21T15:38:00-05:00",
+          "readingMinutes": 5,
+          "whyRead": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. "
+        },
+        {
+          "id": "b43ca9134ffb3a",
+          "title": "Azure Functions Hosted Skills, Meet The Squish",
+          "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+          "source": "Microsoft Dev Blogs",
+          "topic": "Developer tools",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. The post Azure Functions Hosted Skills, Meet The Squish appeared first on Microsoft for Developers .",
+          "publishedAt": "Mon, 21 Dec 2026 20:00:00 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. "
+        },
+        {
+          "id": "19673e221fd0a2",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "source": "GitHub Engineering",
+          "topic": "Engineering",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+          "publishedAt": "Mon, 21 Dec 2026 16:00:00 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. "
+        },
+        {
+          "id": "fallback-eng-3",
+          "title": "Latency numbers every programmer should know",
+          "url": "https://gist.github.com/jboner/2841832",
+          "source": "Jeff Dean notes",
+          "topic": "Performance",
+          "track": "engineering",
+          "section": "evergreen",
+          "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
+          "publishedAt": null,
+          "readingMinutes": 4,
+          "kind": "evergreen",
+          "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
+        }
+      ]
+    },
     {
       "editionDate": "2026-12-21",
       "edition": "2026.355",
