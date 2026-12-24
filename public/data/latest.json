@@ -1,38 +1,52 @@
 {
-  "editionDate": "2026-12-23",
-  "edition": "2026.357",
-  "generatedAt": "2026-12-23T06:01:12.648Z",
+  "editionDate": "2026-12-24",
+  "edition": "2026.358",
+  "generatedAt": "2026-12-24T06:06:15.923Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "hn-51013015",
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood",
-      "source": "Hacker News",
-      "topic": "Community signal",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "417 points and 211 comments on Hacker News.",
-      "publishedAt": "2026-12-22T20:37:35.000Z",
-      "readingMinutes": 5,
-      "signal": 417,
-      "comments": 211,
-      "whyRead": "417 points and 211 comments make this an active technical discussion."
-    },
-    {
-      "id": "4aaf3da22fe936",
-      "title": "Coding agents are giving everyone decision fatigue",
-      "url": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
+      "id": "c9003bae861c56",
+      "title": "Mind the gap: Closing the AI trust gap for developers",
+      "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
       "source": "Stack Overflow Blog",
       "topic": "Software",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it&#x27;s causing?",
-      "publishedAt": "Tue, 22 Dec 2026 15:14:37 GMT",
+      "summary": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
+      "publishedAt": "Wed, 23 Dec 2026 16:59:22 GMT",
       "readingMinutes": 5,
-      "whyRead": "With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. "
+      "whyRead": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren"
+    },
+    {
+      "id": "hn-51030873",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "topic": "Community signal",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "359 points and 196 comments on Hacker News.",
+      "publishedAt": "2026-12-23T23:53:32.000Z",
+      "readingMinutes": 5,
+      "signal": 359,
+      "comments": 196,
+      "whyRead": "359 points and 196 comments make this an active technical discussion."
+    },
+    {
+      "id": "c78fc88819586e",
+      "title": "Keeping track of intent in AI-generated code",
+      "url": "https://dlants.me/intents.html",
+      "source": "Lobsters",
+      "topic": "Programming",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "Comments",
+      "publishedAt": "Wed, 23 Dec 2026 23:52:15 -0600",
+      "readingMinutes": 5,
+      "whyRead": "A fresh programming perspective from Lobsters."
     },
     {
       "id": "54ed526a168572",
@@ -49,20 +63,6 @@
       "whyRead": "This is a first step toward a self-improving analytics agent. "
     },
     {
-      "id": "ca4a88c0de1d06",
-      "title": "Bloom: a (wip) design language for agentic development",
-      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/",
-      "source": "Lobsters",
-      "topic": "Programming",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "Comments",
-      "publishedAt": "Tue, 22 Dec 2026 23:29:27 -0600",
-      "readingMinutes": 5,
-      "whyRead": "A fresh programming perspective from Lobsters."
-    },
-    {
       "id": "9a053218d6faf6",
       "title": "Fragments: December 21",
       "url": "https://martinfowler.com/fragments/2026-12-21.html",
@@ -77,18 +77,18 @@
       "whyRead": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. "
     },
     {
-      "id": "fallback-eng-1",
-      "title": "How to write a good software design document",
-      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
-      "source": "Industrial Empathy",
-      "topic": "Architecture",
+      "id": "fallback-eng-2",
+      "title": "The twelve-factor app methodology remains useful",
+      "url": "https://12factor.net/",
+      "source": "12 Factor",
+      "topic": "Systems",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
+      "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
       "publishedAt": null,
-      "readingMinutes": 8,
+      "readingMinutes": 7,
       "kind": "evergreen",
-      "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
+      "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
     }
   ]
 }
