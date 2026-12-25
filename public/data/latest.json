@@ -1,50 +1,50 @@
 {
-  "editionDate": "2026-12-24",
-  "edition": "2026.358",
-  "generatedAt": "2026-12-24T06:06:15.923Z",
+  "editionDate": "2026-12-25",
+  "edition": "2026.359",
+  "generatedAt": "2026-12-25T06:01:04.347Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "c9003bae861c56",
-      "title": "Mind the gap: Closing the AI trust gap for developers",
-      "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+      "id": "f91c507a889c3e",
+      "title": "A Markdown file isn’t a guardrail",
+      "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
       "source": "Stack Overflow Blog",
       "topic": "Software",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
-      "publishedAt": "Wed, 23 Dec 2026 16:59:22 GMT",
+      "summary": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
+      "publishedAt": "Fri, 25 Dec 2026 05:40:00 GMT",
       "readingMinutes": 5,
-      "whyRead": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren"
+      "whyRead": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution."
     },
     {
-      "id": "hn-51030873",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "id": "hn-51040683",
+      "title": "The App Store and the end of software scarcity",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
       "source": "Hacker News",
       "topic": "Community signal",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "359 points and 196 comments on Hacker News.",
-      "publishedAt": "2026-12-23T23:53:32.000Z",
+      "summary": "107 points and 99 comments on Hacker News.",
+      "publishedAt": "2026-12-24T17:56:56.000Z",
       "readingMinutes": 5,
-      "signal": 359,
-      "comments": 196,
-      "whyRead": "359 points and 196 comments make this an active technical discussion."
+      "signal": 107,
+      "comments": 99,
+      "whyRead": "107 points and 99 comments make this an active technical discussion."
     },
     {
-      "id": "c78fc88819586e",
-      "title": "Keeping track of intent in AI-generated code",
-      "url": "https://dlants.me/intents.html",
+      "id": "96facfb4055b35",
+      "title": "Writing an ASan Runtime in Zig #0",
+      "url": "https://dzfrias.dev/blog/asan-zig-0/",
       "source": "Lobsters",
       "topic": "Programming",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
       "summary": "Comments",
-      "publishedAt": "Wed, 23 Dec 2026 23:52:15 -0600",
+      "publishedAt": "Thu, 24 Dec 2026 22:55:09 -0600",
       "readingMinutes": 5,
       "whyRead": "A fresh programming perspective from Lobsters."
     },
@@ -77,18 +77,18 @@
       "whyRead": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. "
     },
     {
-      "id": "fallback-eng-2",
-      "title": "The twelve-factor app methodology remains useful",
-      "url": "https://12factor.net/",
-      "source": "12 Factor",
-      "topic": "Systems",
+      "id": "fallback-eng-3",
+      "title": "Latency numbers every programmer should know",
+      "url": "https://gist.github.com/jboner/2841832",
+      "source": "Jeff Dean notes",
+      "topic": "Performance",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
+      "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
       "publishedAt": null,
-      "readingMinutes": 7,
+      "readingMinutes": 4,
       "kind": "evergreen",
-      "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
+      "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
     }
   ]
 }
