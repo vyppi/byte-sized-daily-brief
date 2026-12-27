@@ -1,24 +1,38 @@
 {
-  "editionDate": "2026-12-26",
-  "edition": "2026.360",
-  "generatedAt": "2026-12-26T05:54:11.871Z",
+  "editionDate": "2026-12-27",
+  "edition": "2026.361",
+  "generatedAt": "2026-12-27T05:46:36.345Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "hn-51054983",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "id": "hn-51070142",
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
       "source": "Hacker News",
       "topic": "Community signal",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "154 points and 100 comments on Hacker News.",
-      "publishedAt": "2026-12-25T23:17:07.000Z",
+      "summary": "21 points and 2 comments on Hacker News.",
+      "publishedAt": "2026-12-27T03:57:34.000Z",
       "readingMinutes": 5,
-      "signal": 154,
-      "comments": 100,
-      "whyRead": "154 points and 100 comments make this an active technical discussion."
+      "signal": 21,
+      "comments": 2,
+      "whyRead": "21 points and 2 comments make this an active technical discussion."
+    },
+    {
+      "id": "62ef928b9fc63b",
+      "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
+      "url": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
+      "source": "Lobsters",
+      "topic": "Programming",
+      "track": "engineering",
+      "section": "brief",
+      "kind": "current",
+      "summary": "Comments",
+      "publishedAt": "Sat, 26 Dec 2026 16:02:16 -0600",
+      "readingMinutes": 5,
+      "whyRead": "A fresh programming perspective from Lobsters."
     },
     {
       "id": "f91c507a889c3e",
@@ -33,20 +47,6 @@
       "publishedAt": "Fri, 25 Dec 2026 05:40:00 GMT",
       "readingMinutes": 5,
       "whyRead": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution."
-    },
-    {
-      "id": "93053627b969e8",
-      "title": "Comparing parallel functional array languages: Programming and performance",
-      "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
-      "source": "Lobsters",
-      "topic": "Programming",
-      "track": "engineering",
-      "section": "brief",
-      "kind": "current",
-      "summary": "Comments",
-      "publishedAt": "Fri, 25 Dec 2026 22:50:51 -0600",
-      "readingMinutes": 5,
-      "whyRead": "A fresh programming perspective from Lobsters."
     },
     {
       "id": "3e09560779a26b",
@@ -77,18 +77,18 @@
       "whyRead": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. "
     },
     {
-      "id": "fallback-eng-1",
-      "title": "How to write a good software design document",
-      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
-      "source": "Industrial Empathy",
-      "topic": "Architecture",
+      "id": "fallback-eng-2",
+      "title": "The twelve-factor app methodology remains useful",
+      "url": "https://12factor.net/",
+      "source": "12 Factor",
+      "topic": "Systems",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written.",
+      "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
       "publishedAt": null,
-      "readingMinutes": 8,
+      "readingMinutes": 7,
       "kind": "evergreen",
-      "whyRead": "A practical structure for explaining context, goals, alternatives, trade-offs and implementation plans before code is written."
+      "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
     }
   ]
 }
