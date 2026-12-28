@@ -1,6 +1,100 @@
 {
-  "generatedAt": "2026-12-27T05:46:36.345Z",
+  "generatedAt": "2026-12-28T06:35:42.845Z",
   "editions": [
+    {
+      "editionDate": "2026-12-28",
+      "edition": "2026.362",
+      "generatedAt": "2026-12-28T06:35:42.845Z",
+      "itemCount": 6,
+      "items": [
+        {
+          "id": "hn-51080048",
+          "title": "M4 Max on Linux: up to 2.8× the battery life",
+          "url": "https://axxzywastaken.github.io/aurora-feed/",
+          "source": "Hacker News",
+          "topic": "Community signal",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "363 points and 195 comments on Hacker News.",
+          "publishedAt": "2026-12-28T00:56:44.000Z",
+          "readingMinutes": 5,
+          "signal": 363,
+          "comments": 195,
+          "whyRead": "363 points and 195 comments make this an active technical discussion."
+        },
+        {
+          "id": "6571c65062e31c",
+          "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+          "url": "https://cargo-portable.netlify.app/",
+          "source": "Lobsters",
+          "topic": "Programming",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Comments",
+          "publishedAt": "Sun, 27 Dec 2026 21:42:03 -0600",
+          "readingMinutes": 5,
+          "whyRead": "A fresh programming perspective from Lobsters."
+        },
+        {
+          "id": "f91c507a889c3e",
+          "title": "A Markdown file isn’t a guardrail",
+          "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+          "source": "Stack Overflow Blog",
+          "topic": "Software",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
+          "publishedAt": "Fri, 25 Dec 2026 05:40:00 GMT",
+          "readingMinutes": 5,
+          "whyRead": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution."
+        },
+        {
+          "id": "f6a956650d7a1e",
+          "title": "Highlights from Git 2.98",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "source": "GitHub Engineering",
+          "topic": "Engineering",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+          "publishedAt": "Mon, 21 Dec 2026 17:30:16 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3."
+        },
+        {
+          "id": "b43ca9134ffb3a",
+          "title": "Azure Functions Hosted Skills, Meet The Squish",
+          "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+          "source": "Microsoft Dev Blogs",
+          "topic": "Developer tools",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. The post Azure Functions Hosted Skills, Meet The Squish appeared first on Microsoft for Developers .",
+          "publishedAt": "Mon, 21 Dec 2026 20:00:00 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. "
+        },
+        {
+          "id": "fallback-eng-3",
+          "title": "Latency numbers every programmer should know",
+          "url": "https://gist.github.com/jboner/2841832",
+          "source": "Jeff Dean notes",
+          "topic": "Performance",
+          "track": "engineering",
+          "section": "evergreen",
+          "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
+          "publishedAt": null,
+          "readingMinutes": 4,
+          "kind": "evergreen",
+          "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
+        }
+      ]
+    },
     {
       "editionDate": "2026-12-27",
       "edition": "2026.361",
