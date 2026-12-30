@@ -1,6 +1,100 @@
 {
-  "generatedAt": "2026-12-29T07:08:43.355Z",
+  "generatedAt": "2026-12-30T06:29:01.779Z",
   "editions": [
+    {
+      "editionDate": "2026-12-30",
+      "edition": "2026.364",
+      "generatedAt": "2026-12-30T06:29:01.779Z",
+      "itemCount": 6,
+      "items": [
+        {
+          "id": "hn-51109304",
+          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+          "source": "Hacker News",
+          "topic": "Community signal",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "209 points and 33 comments on Hacker News.",
+          "publishedAt": "2026-12-29T20:17:47.000Z",
+          "readingMinutes": 5,
+          "signal": 209,
+          "comments": 33,
+          "whyRead": "209 points and 33 comments make this an active technical discussion."
+        },
+        {
+          "id": "d0f48b76c7b235",
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "source": "GitHub Engineering",
+          "topic": "Engineering",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared fi",
+          "publishedAt": "Tue, 29 Dec 2026 16:00:00 +0000",
+          "readingMinutes": 5,
+          "whyRead": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, "
+        },
+        {
+          "id": "5f4bfcb71cbe12",
+          "title": "The results of the 2026 Developer Survey are here!",
+          "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+          "source": "Stack Overflow Blog",
+          "topic": "Software",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Below, we’ll highlight some of the results we found interesting about what&#x27;s going in the life of technologists, their technologies, AI usage, and more.",
+          "publishedAt": "Tue, 29 Dec 2026 15:00:00 GMT",
+          "readingMinutes": 5,
+          "whyRead": "Below, we’ll highlight some of the results we found interesting about what&#x27;s going in the life of technologists, their technologies, AI usage, and more."
+        },
+        {
+          "id": "df5381fa545ad2",
+          "title": "I'm Leaving GitHub, Personally",
+          "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+          "source": "Lobsters",
+          "topic": "Programming",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Comments",
+          "publishedAt": "Tue, 29 Dec 2026 19:32:46 -0600",
+          "readingMinutes": 5,
+          "whyRead": "A fresh programming perspective from Lobsters."
+        },
+        {
+          "id": "b43ca9134ffb3a",
+          "title": "Azure Functions Hosted Skills, Meet The Squish",
+          "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+          "source": "Microsoft Dev Blogs",
+          "topic": "Developer tools",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. The post Azure Functions Hosted Skills, Meet The Squish appeared first on Microsoft for Developers .",
+          "publishedAt": "Mon, 21 Dec 2026 20:00:00 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. "
+        },
+        {
+          "id": "fallback-eng-2",
+          "title": "The twelve-factor app methodology remains useful",
+          "url": "https://12factor.net/",
+          "source": "12 Factor",
+          "topic": "Systems",
+          "track": "engineering",
+          "section": "evergreen",
+          "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
+          "publishedAt": null,
+          "readingMinutes": 7,
+          "kind": "evergreen",
+          "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
+        }
+      ]
+    },
     {
       "editionDate": "2026-12-29",
       "edition": "2026.363",
