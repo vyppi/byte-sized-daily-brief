@@ -1,66 +1,66 @@
 {
-  "editionDate": "2026-12-30",
-  "edition": "2026.364",
-  "generatedAt": "2026-12-30T06:29:01.779Z",
+  "editionDate": "2026-12-31",
+  "edition": "2026.365",
+  "generatedAt": "2026-12-31T06:23:38.778Z",
   "sourceCount": 6,
   "items": [
     {
-      "id": "hn-51109304",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "id": "hn-51123381",
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
       "source": "Hacker News",
       "topic": "Community signal",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "209 points and 33 comments on Hacker News.",
-      "publishedAt": "2026-12-29T20:17:47.000Z",
+      "summary": "144 points and 79 comments on Hacker News.",
+      "publishedAt": "2026-12-30T19:51:05.000Z",
       "readingMinutes": 5,
-      "signal": 209,
-      "comments": 33,
-      "whyRead": "209 points and 33 comments make this an active technical discussion."
+      "signal": 144,
+      "comments": 79,
+      "whyRead": "144 points and 79 comments make this an active technical discussion."
     },
     {
-      "id": "d0f48b76c7b235",
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "id": "a399548b773e67",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
       "source": "GitHub Engineering",
       "topic": "Engineering",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared fi",
-      "publishedAt": "Tue, 29 Dec 2026 16:00:00 +0000",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "publishedAt": "Wed, 30 Dec 2026 16:00:00 +0000",
       "readingMinutes": 5,
-      "whyRead": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, "
+      "whyRead": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. "
     },
     {
-      "id": "5f4bfcb71cbe12",
-      "title": "The results of the 2026 Developer Survey are here!",
-      "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+      "id": "5e72b8ed80dd76",
+      "title": "Building shared coding guidelines for AI (and people too)",
+      "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
       "source": "Stack Overflow Blog",
       "topic": "Software",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "Below, we’ll highlight some of the results we found interesting about what&#x27;s going in the life of technologists, their technologies, AI usage, and more.",
-      "publishedAt": "Tue, 29 Dec 2026 15:00:00 GMT",
+      "summary": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
+      "publishedAt": "Wed, 30 Dec 2026 15:00:00 GMT",
       "readingMinutes": 5,
-      "whyRead": "Below, we’ll highlight some of the results we found interesting about what&#x27;s going in the life of technologists, their technologies, AI usage, and more."
+      "whyRead": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious."
     },
     {
-      "id": "df5381fa545ad2",
-      "title": "I'm Leaving GitHub, Personally",
-      "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+      "id": "5688f47381ce30",
+      "title": "Multistep Machines",
+      "url": "https://blog.cofree.coffee/2026-12-30-multistep-machines/",
       "source": "Lobsters",
       "topic": "Programming",
       "track": "engineering",
       "section": "brief",
       "kind": "current",
-      "summary": "Comments",
-      "publishedAt": "Tue, 29 Dec 2026 19:32:46 -0600",
+      "summary": "I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore machines (and lenses in general). Comments",
+      "publishedAt": "Wed, 30 Dec 2026 21:00:43 -0600",
       "readingMinutes": 5,
-      "whyRead": "A fresh programming perspective from Lobsters."
+      "whyRead": "I've been working through formalizing the category of Polynomial Functors in Agda. "
     },
     {
       "id": "b43ca9134ffb3a",
@@ -77,18 +77,18 @@
       "whyRead": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. "
     },
     {
-      "id": "fallback-eng-2",
-      "title": "The twelve-factor app methodology remains useful",
-      "url": "https://12factor.net/",
-      "source": "12 Factor",
-      "topic": "Systems",
+      "id": "fallback-eng-3",
+      "title": "Latency numbers every programmer should know",
+      "url": "https://gist.github.com/jboner/2841832",
+      "source": "Jeff Dean notes",
+      "topic": "Performance",
       "track": "engineering",
       "section": "evergreen",
-      "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
+      "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
       "publishedAt": null,
-      "readingMinutes": 7,
+      "readingMinutes": 4,
       "kind": "evergreen",
-      "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
+      "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
     }
   ]
 }

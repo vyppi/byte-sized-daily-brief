@@ -1,6 +1,100 @@
 {
-  "generatedAt": "2026-12-30T06:29:01.779Z",
+  "generatedAt": "2026-12-31T06:23:38.778Z",
   "editions": [
+    {
+      "editionDate": "2026-12-31",
+      "edition": "2026.365",
+      "generatedAt": "2026-12-31T06:23:38.778Z",
+      "itemCount": 6,
+      "items": [
+        {
+          "id": "hn-51123381",
+          "title": "Terminal Graphics Kit",
+          "url": "https://www.tgk.dev/",
+          "source": "Hacker News",
+          "topic": "Community signal",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "144 points and 79 comments on Hacker News.",
+          "publishedAt": "2026-12-30T19:51:05.000Z",
+          "readingMinutes": 5,
+          "signal": 144,
+          "comments": 79,
+          "whyRead": "144 points and 79 comments make this an active technical discussion."
+        },
+        {
+          "id": "a399548b773e67",
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+          "source": "GitHub Engineering",
+          "topic": "Engineering",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+          "publishedAt": "Wed, 30 Dec 2026 16:00:00 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. "
+        },
+        {
+          "id": "5e72b8ed80dd76",
+          "title": "Building shared coding guidelines for AI (and people too)",
+          "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+          "source": "Stack Overflow Blog",
+          "topic": "Software",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
+          "publishedAt": "Wed, 30 Dec 2026 15:00:00 GMT",
+          "readingMinutes": 5,
+          "whyRead": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious."
+        },
+        {
+          "id": "5688f47381ce30",
+          "title": "Multistep Machines",
+          "url": "https://blog.cofree.coffee/2026-12-30-multistep-machines/",
+          "source": "Lobsters",
+          "topic": "Programming",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore machines (and lenses in general). Comments",
+          "publishedAt": "Wed, 30 Dec 2026 21:00:43 -0600",
+          "readingMinutes": 5,
+          "whyRead": "I've been working through formalizing the category of Polynomial Functors in Agda. "
+        },
+        {
+          "id": "b43ca9134ffb3a",
+          "title": "Azure Functions Hosted Skills, Meet The Squish",
+          "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+          "source": "Microsoft Dev Blogs",
+          "topic": "Developer tools",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. The post Azure Functions Hosted Skills, Meet The Squish appeared first on Microsoft for Developers .",
+          "publishedAt": "Mon, 21 Dec 2026 20:00:00 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. "
+        },
+        {
+          "id": "fallback-eng-3",
+          "title": "Latency numbers every programmer should know",
+          "url": "https://gist.github.com/jboner/2841832",
+          "source": "Jeff Dean notes",
+          "topic": "Performance",
+          "track": "engineering",
+          "section": "evergreen",
+          "summary": "A compact mental model for the relative cost of CPU, memory, networks and storage.",
+          "publishedAt": null,
+          "readingMinutes": 4,
+          "kind": "evergreen",
+          "whyRead": "A compact mental model for the relative cost of CPU, memory, networks and storage."
+        }
+      ]
+    },
     {
       "editionDate": "2026-12-30",
       "edition": "2026.364",
