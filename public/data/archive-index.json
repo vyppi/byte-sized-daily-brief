@@ -1,6 +1,100 @@
 {
-  "generatedAt": "2026-12-31T06:23:38.778Z",
+  "generatedAt": "2027-01-01T06:56:08.946Z",
   "editions": [
+    {
+      "editionDate": "2027-01-01",
+      "edition": "2027.001",
+      "generatedAt": "2027-01-01T06:56:08.946Z",
+      "itemCount": 6,
+      "items": [
+        {
+          "id": "14273826498b23",
+          "title": "Why demand for code is infinite: How AI creates more developer jobs",
+          "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+          "source": "Stack Overflow Blog",
+          "topic": "Software",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.",
+          "publishedAt": "Thu, 31 Dec 2026 15:00:00 GMT",
+          "readingMinutes": 5,
+          "whyRead": "Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans."
+        },
+        {
+          "id": "hn-51136885",
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "url": "https://river.ai/river-1-base",
+          "source": "Hacker News",
+          "topic": "Community signal",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "774 points and 186 comments on Hacker News.",
+          "publishedAt": "2026-12-31T18:35:42.000Z",
+          "readingMinutes": 5,
+          "signal": 774,
+          "comments": 186,
+          "whyRead": "774 points and 186 comments make this an active technical discussion."
+        },
+        {
+          "id": "5b5c308f204a0a",
+          "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+          "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+          "source": "Lobsters",
+          "topic": "Programming",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible to people rather than think about source code. Comments",
+          "publishedAt": "Thu, 31 Dec 2026 10:59:06 -0600",
+          "readingMinutes": 5,
+          "whyRead": "A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer m"
+        },
+        {
+          "id": "a399548b773e67",
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+          "source": "GitHub Engineering",
+          "topic": "Engineering",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+          "publishedAt": "Wed, 30 Dec 2026 16:00:00 +0000",
+          "readingMinutes": 5,
+          "whyRead": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. "
+        },
+        {
+          "id": "980a97be529898",
+          "title": "Engineering coffee orders over GraphQL",
+          "url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+          "source": "Stack Overflow Blog",
+          "topic": "Software",
+          "track": "engineering",
+          "section": "brief",
+          "kind": "current",
+          "summary": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.",
+          "publishedAt": "Fri, 01 Jan 2027 05:40:00 GMT",
+          "readingMinutes": 5,
+          "whyRead": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame"
+        },
+        {
+          "id": "fallback-eng-2",
+          "title": "The twelve-factor app methodology remains useful",
+          "url": "https://12factor.net/",
+          "source": "12 Factor",
+          "topic": "Systems",
+          "track": "engineering",
+          "section": "evergreen",
+          "summary": "Review the durable principles behind portable, observable and operationally sound web services.",
+          "publishedAt": null,
+          "readingMinutes": 7,
+          "kind": "evergreen",
+          "whyRead": "Review the durable principles behind portable, observable and operationally sound web services."
+        }
+      ]
+    },
     {
       "editionDate": "2026-12-31",
       "edition": "2026.365",
